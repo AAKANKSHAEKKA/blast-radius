@@ -2,6 +2,8 @@
 Detects an intrusion, shows where it can spread, and suggests what to block.
 Starter version: detection uses simple rules and the data is made up.
 
+Detection uses a Random Forest trained on CICIDS2017 DDoS traffic. Device names in the demo are assigned by me.
+
 ## Run
     pip install -r requirements.txt
     streamlit run app.py
