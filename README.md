@@ -1,4 +1,4 @@
-# BlastRadius
+# BlastRadius / AttackGraph
 
 Detects an intrusion, shows where it can spread, and suggests what to block.
 Built for the Dunesday hackathon, Track 1: Project Doomsday.
